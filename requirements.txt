@@ -1,0 +1,16 @@
+# ── Core pipeline ────────────────────────────────────────────
+anthropic>=0.40.0              # Claude API (question generation)
+chromadb>=0.5.0                # local vector store
+sentence-transformers>=3.0.0   # local embedding model (all-MiniLM-L6-v2)
+
+# ── Document output ───────────────────────────────────────────
+python-docx>=1.1.0             # Word document export
+
+# ── PDF parsing (for loading PYQ PDFs) ───────────────────────
+pdfplumber>=0.11.0             # extract text from PDF files
+
+# ── Data handling ─────────────────────────────────────────────
+numpy>=1.26.0                  # used by sentence-transformers
+
+# ── Optional: Streamlit UI ────────────────────────────────────
+streamlit>=1.35.0            # uncomment if you want a web UI

@@ -1,0 +1,184 @@
+[
+  {
+    "year": 2024, "set": "Set1",
+    "chapter": "Current Electricity", "topic": "Wheatstone Bridge",
+    "marks": 3, "type": "short_answer",
+    "question": "State the principle of Wheatstone bridge. Derive the condition for its balance using Kirchhoff's laws.",
+    "answer_hint": "When P/Q = R/S, no current flows through galvanometer. Derive using KVL."
+  },
+  {
+    "year": 2024, "set": "Set1",
+    "chapter": "Electrostatic Potential and Capacitance", "topic": "Capacitors",
+    "marks": 2, "type": "short_answer",
+    "question": "Two capacitors of capacitance 4μF and 6μF are connected in series. Find the equivalent capacitance.",
+    "answer_hint": "1/C = 1/C1 + 1/C2 = 1/4 + 1/6 = 5/12, so C = 2.4μF"
+  },
+  {
+    "year": 2024, "set": "Set1",
+    "chapter": "Ray Optics", "topic": "Total Internal Reflection",
+    "marks": 5, "type": "long_answer",
+    "question": "Explain the phenomenon of total internal reflection. Derive an expression for the critical angle. Mention two applications of total internal reflection.",
+    "answer_hint": "At critical angle, refracted ray is at 90°. sin(ic) = n2/n1. Applications: optical fibre, diamond sparkle."
+  },
+  {
+    "year": 2024, "set": "Set1",
+    "chapter": "Dual Nature of Radiation and Matter", "topic": "Photoelectric Effect",
+    "marks": 1, "type": "mcq",
+    "question": "The stopping potential in photoelectric effect does NOT depend on: (a) frequency (b) intensity (c) metal used (d) wavelength",
+    "answer_hint": "Answer: (b) intensity"
+  },
+  {
+    "year": 2023, "set": "Set1",
+    "chapter": "Current Electricity", "topic": "Kirchhoff's Laws",
+    "marks": 3, "type": "short_answer",
+    "question": "State Kirchhoff's current and voltage laws. Apply them to find the current through the 4Ω resistor in a given circuit.",
+    "answer_hint": "KCL: sum of currents at junction = 0. KVL: sum of EMFs = sum of IR drops."
+  },
+  {
+    "year": 2023, "set": "Set1",
+    "chapter": "Electromagnetic Induction", "topic": "Faraday's Law",
+    "marks": 3, "type": "short_answer",
+    "question": "State Faraday's laws of electromagnetic induction. A coil of 200 turns and area 0.04m² is placed in a magnetic field that changes from 0.1T to 0.5T in 0.2s. Find the induced EMF.",
+    "answer_hint": "EMF = -N × dΦ/dt = 200 × 0.04 × (0.4/0.2) = 16V"
+  },
+  {
+    "year": 2023, "set": "Set1",
+    "chapter": "Wave Optics", "topic": "Young's Double Slit",
+    "marks": 5, "type": "long_answer",
+    "question": "Describe Young's double slit experiment. Derive an expression for fringe width. How does fringe width change when the apparatus is immersed in water?",
+    "answer_hint": "β = λD/d. In water, λ decreases so fringe width decreases by factor n."
+  },
+  {
+    "year": 2023, "set": "Set1",
+    "chapter": "Nuclei", "topic": "Radioactivity",
+    "marks": 2, "type": "short_answer",
+    "question": "Define half-life of a radioactive element. If initial activity is 3200 disintegrations/s and after 4 half-lives it becomes 200 dis/s, verify this.",
+    "answer_hint": "A = A₀/(2^n) = 3200/16 = 200 dis/s. Verified."
+  },
+  {
+    "year": 2023, "set": "Set1",
+    "chapter": "Moving Charges and Magnetism", "topic": "Biot-Savart Law",
+    "marks": 3, "type": "short_answer",
+    "question": "State Biot-Savart law. Using it, derive the expression for magnetic field at the centre of a circular current-carrying loop.",
+    "answer_hint": "B = μ₀I/2R at centre of circular loop."
+  },
+  {
+    "year": 2022, "set": "Set1",
+    "chapter": "Electric Charges and Fields", "topic": "Gauss's Law",
+    "marks": 5, "type": "long_answer",
+    "question": "State Gauss's law in electrostatics. Using it, derive expressions for electric field due to (i) an infinitely long straight wire, (ii) an infinite plane sheet of charge.",
+    "answer_hint": "Wire: E = λ/(2πε₀r). Sheet: E = σ/(2ε₀)."
+  },
+  {
+    "year": 2022, "set": "Set1",
+    "chapter": "Alternating Current", "topic": "LCR Circuit",
+    "marks": 5, "type": "long_answer",
+    "question": "Draw a phasor diagram for a series LCR circuit. Derive an expression for impedance and phase angle. What is the condition for resonance?",
+    "answer_hint": "Z = √(R² + (XL-XC)²). At resonance XL = XC, Z = R, current max."
+  },
+  {
+    "year": 2022, "set": "Set1",
+    "chapter": "Current Electricity", "topic": "Potentiometer",
+    "marks": 3, "type": "short_answer",
+    "question": "Explain how a potentiometer can be used to compare the EMFs of two cells. Draw the circuit diagram.",
+    "answer_hint": "E1/E2 = L1/L2 where L1 and L2 are balancing lengths."
+  },
+  {
+    "year": 2022, "set": "Set1",
+    "chapter": "Semiconductor Electronics", "topic": "p-n Junction",
+    "marks": 2, "type": "short_answer",
+    "question": "Explain the formation of depletion region in a p-n junction. What happens to its width under forward bias?",
+    "answer_hint": "Depletion layer formed by diffusion. Width decreases under forward bias."
+  },
+  {
+    "year": 2021, "set": "Set1",
+    "chapter": "Ray Optics", "topic": "Lens Formula",
+    "marks": 3, "type": "short_answer",
+    "question": "Derive the thin lens formula (1/v - 1/u = 1/f) using the concept of refraction at two spherical surfaces.",
+    "answer_hint": "Apply refraction formula at each surface and combine."
+  },
+  {
+    "year": 2021, "set": "Set1",
+    "chapter": "Atoms", "topic": "Bohr Model",
+    "marks": 5, "type": "long_answer",
+    "question": "State the postulates of Bohr's model of hydrogen atom. Derive expressions for (i) radius of nth orbit (ii) energy of electron in nth orbit.",
+    "answer_hint": "rn = n²a₀, En = -13.6/n² eV where a₀ = 0.529Å."
+  },
+  {
+    "year": 2021, "set": "Set1",
+    "chapter": "Electromagnetic Induction", "topic": "Self Inductance",
+    "marks": 2, "type": "short_answer",
+    "question": "Define self-inductance of a coil. Write its SI unit. Find the self-inductance of a solenoid of length 0.5m, area 20cm² with 1000 turns.",
+    "answer_hint": "L = μ₀n²V. SI unit: Henry. L = 4π×10⁻⁷ × (1000/0.5)² × 0.5 × 20×10⁻⁴"
+  },
+  {
+    "year": 2020, "set": "Set1",
+    "chapter": "Wave Optics", "topic": "Interference",
+    "marks": 3, "type": "short_answer",
+    "question": "What are coherent sources? Why are coherent sources necessary for sustained interference? Explain constructive and destructive interference.",
+    "answer_hint": "Coherent = same frequency + constant phase diff. Constructive: path diff = nλ. Destructive: (2n-1)λ/2."
+  },
+  {
+    "year": 2020, "set": "Set1",
+    "chapter": "Dual Nature of Radiation and Matter", "topic": "de Broglie Wavelength",
+    "marks": 2, "type": "short_answer",
+    "question": "State de Broglie hypothesis. An electron is accelerated through 100V. Calculate its de Broglie wavelength.",
+    "answer_hint": "λ = h/mv = h/√(2meV) = 12.27/√V Å = 1.227Å"
+  },
+  {
+    "year": 2020, "set": "Set1",
+    "chapter": "Magnetism and Matter", "topic": "Para/Dia/Ferromagnetism",
+    "marks": 3, "type": "short_answer",
+    "question": "Distinguish between paramagnetic, diamagnetic and ferromagnetic materials on the basis of (i) susceptibility (ii) behavior in non-uniform magnetic field.",
+    "answer_hint": "Para: small +χ, weakly attracted. Dia: small -χ, weakly repelled. Ferro: large +χ, strongly attracted."
+  },
+  {
+    "year": 2019, "set": "Set1",
+    "chapter": "Electrostatic Potential and Capacitance", "topic": "Energy Stored in Capacitor",
+    "marks": 2, "type": "short_answer",
+    "question": "Derive the expression for the energy stored in a charged capacitor. Where is this energy stored?",
+    "answer_hint": "U = Q²/2C = CV²/2 = QV/2. Energy stored in electric field."
+  },
+  {
+    "year": 2019, "set": "Set1",
+    "chapter": "Alternating Current", "topic": "Transformers",
+    "marks": 3, "type": "short_answer",
+    "question": "Explain the principle of a transformer. Derive the relation between turns ratio and voltage ratio. What are energy losses in a transformer?",
+    "answer_hint": "Vs/Vp = Ns/Np. Losses: eddy current, hysteresis, copper loss, flux leakage."
+  },
+  {
+    "year": 2019, "set": "Set1",
+    "chapter": "Semiconductor Electronics", "topic": "Logic Gates",
+    "marks": 2, "type": "short_answer",
+    "question": "Draw the circuit symbol and truth table for NAND gate. Show how NAND gate can be used as a universal gate by realising NOT and AND gates.",
+    "answer_hint": "NOT: connect both inputs together. AND: NAND followed by NOT."
+  },
+  {
+    "year": 2019, "set": "Set1",
+    "chapter": "Nuclei", "topic": "Nuclear Binding Energy",
+    "marks": 3, "type": "short_answer",
+    "question": "Define binding energy per nucleon. Draw the binding energy per nucleon vs mass number curve and explain the stability of nuclei.",
+    "answer_hint": "Peak at Fe-56 (~8.8 MeV). Heavy nuclei fission, light nuclei fusion both release energy."
+  },
+  {
+    "year": 2024, "set": "Set1",
+    "chapter": "Electric Charges and Fields", "topic": "Electric Dipole",
+    "marks": 1, "type": "assertion_reason",
+    "question": "Assertion: The electric field due to a dipole on its axial line is twice that on its equatorial line. Reason: Electric dipole moment is a vector quantity.",
+    "answer_hint": "Answer: (b) Assertion is true, Reason is true but not the correct explanation."
+  },
+  {
+    "year": 2024, "set": "Set1",
+    "chapter": "Electromagnetic Waves", "topic": "EM Spectrum",
+    "marks": 1, "type": "mcq",
+    "question": "Which of the following has the highest frequency? (a) X-rays (b) Gamma rays (c) UV rays (d) Microwaves",
+    "answer_hint": "Answer: (b) Gamma rays"
+  },
+  {
+    "year": 2023, "set": "Set1",
+    "chapter": "Ray Optics", "topic": "Optical Instruments",
+    "marks": 4, "type": "case_study",
+    "question": "A compound microscope has an objective of focal length 2cm and eyepiece of focal length 5cm. The image formed by objective is 14cm from the eyepiece. (i) What is the magnification by objective? (ii) What is the total magnification? (iii) Why is the final image inverted? (iv) How can you increase the magnifying power?",
+    "answer_hint": "Apply lens formula and magnification formula for each lens separately."
+  }
+]
